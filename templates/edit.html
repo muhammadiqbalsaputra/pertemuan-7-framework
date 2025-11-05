@@ -1,20 +1,25 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-    <title>Edit Pengguna</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Barang</title>
 </head>
 <body>
-    <h1>Edit Pengguna: {{ user.name }}</h1>
+    <h1>Edit Barang: {{ barang.nama }}</h1>
     
-    <form action="{{ url_for('update', id=user.id) }}" method="POST">
+    <!-- Form ini akan mengirim data ke rute /update/<id> -->
+    <form action="{{ url_for('update', id=barang.id) }}" method="POST">
         <div>
-            <label>Nama:</label>
-            <input type="text" name="name" value="{{ user.name }}" required>
+            <label for="nama">Nama Barang:</label>
+            <!-- Tampilkan data lama di 'value' -->
+            <input type="text" id="nama" name="nama" value="{{ barang.nama }}" required>
         </div>
         <br>
         <div>
-            <label>Email:</label>
-            <input type="email" name="email" value="{{ user.email }}" required>
+            <label for="harga">Harga:</label>
+            <!-- Tampilkan data lama di 'value' -->
+            <input type="number" id="harga" name="harga" value="{{ barang.harga }}" required>
         </div>
         <br>
         <div>

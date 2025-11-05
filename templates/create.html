@@ -1,20 +1,23 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-    <title>Tambah Pengguna</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Barang</title>
 </head>
 <body>
-    <h1>Tambah Pengguna Baru</h1>
+    <h1>Tambah Barang Baru</h1>
     
+    <!-- Form ini akan mengirim data ke rute /create dengan metode POST -->
     <form action="{{ url_for('create') }}" method="POST">
         <div>
-            <label>Nama:</label>
-            <input type="text" name="name" required>
+            <label for="nama">Nama Barang:</label>
+            <input type="text" id="nama" name="nama" required>
         </div>
         <br>
         <div>
-            <label>Email:</label>
-            <input type="email" name="email" required>
+            <label for="harga">Harga:</label>
+            <input type="number" id="harga" name="harga" required>
         </div>
         <br>
         <div>
