@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tambah Pengguna</title>
+</head>
+<body>
+    <h1>Tambah Pengguna Baru</h1>
+    
+    <form action="{{ url_for('create') }}" method="POST">
+        <div>
+            <label>Nama:</label>
+            <input type="text" name="name" required>
+        </div>
+        <br>
+        <div>
+            <label>Email:</label>
+            <input type="email" name="email" required>
+        </div>
+        <br>
+        <div>
+            <button type="submit">Simpan</button>
+        </div>
+    </form>
+    
+    <br>
+    <a href="{{ url_for('index') }}">Kembali ke Daftar</a>
+
+</body>
+</html>
